@@ -1,80 +1,31 @@
-🍔 BiteBox - Food Delivery Web Application
-📌 Overview
+# BiteBox
 
-BiteBox is a responsive food delivery web application developed using HTML5, CSS3, and JavaScript. The platform provides users with an intuitive and engaging interface to browse food items, explore different categories, and enjoy a seamless online food-ordering experience.
+BiteBox is a responsive food-ordering front end built with HTML, CSS, and vanilla JavaScript. Open `index.html` in a browser to get started.
 
-The project focuses on creating a modern and user-friendly design while implementing interactive features that enhance usability across desktops, tablets, and mobile devices.
+## Features
 
-✨ Features
-Responsive design for all screen sizes
-Attractive and modern UI
-Interactive navigation menu
-Food categories and menu browsing
-Featured dishes section
-Smooth scrolling and animations
-Mobile-friendly layout
-Dynamic user interactions using JavaScript
-🛠️ Technology Stack
-Frontend
-HTML5
-CSS3
-JavaScript
-Tools
-Git
-GitHub
-VS Code
-📂 Project Structure
-Plain Text
-BITEBOX/
-│
-├── index.html
-├── css/
-│ └── style.css
-├── js/
-│ └── script.js
-├── images/
-│ └── ...
-└── README.md
-🚀 Getting Started
-Prerequisites
+- Browse, search, and filter food by category.
+- Add, edit, and remove menu items.
+- Add dishes or combo offers to a persistent shopping cart; change quantities and review the order summary.
+- Switch between light and dark themes.
+- Create and use a local demo account.
+- Responsive layouts for mobile, tablet, and desktop.
 
-You only need a modern web browser such as:
+## Project structure
 
-Google Chrome
-Microsoft Edge
-Mozilla Firefox
-Installation
-Clone the repository
-Shell
-git clone https://github.com/BishnupriyaMohapatra/BITEBOX.git
-Navigate to the project folder
-Shell
-cd BITEBOX
- 
-Open index.html in your browser
-💡 Key Learnings
+- `index.html` and `Home.html` — home page
+- `menu.html` — food menu and menu-item editor
+- `bitedeals.html` — combo offers
+- `Cart.html` — shopping cart and order summary
+- `login.html` and `signup.html` — demo account screens
+- `css/style.css` — shared styling and responsive layouts
+- `js/script.js` — browser-side interactions and local storage
+- `images/` and `media/` — project image and video assets
 
-Through this project, I gained practical experience in:
+## Run locally
 
-Building responsive web applications
-Creating visually appealing user interfaces
-Implementing interactive JavaScript functionality
-Applying CSS styling and layout techniques
-Managing projects using Git and GitHub
-🎯 Future Enhancements
-User Authentication
-Food Search Functionality
-Shopping Cart System
-Online Payment Integration
-Order Tracking Feature
-Backend and Database Integration
-👩‍💻 Author
+No build step or package installation is required. Open `index.html` in a modern browser, or serve the project folder with any static web server.
 
-Bishnupriya Mohapatra
+## Demo limitations
 
-GitHub: https://github.com/BishnupriyaMohapatra
-📄 License
-
-This project is created for educational and learning purposes. Feel free to use and modify it for personal and academic projects.
-
-⭐ If you like this project, consider giving it a star on GitHub!
+Menu changes, cart contents, theme preference, and demo account data are stored in the current browser using `localStorage`. This is a front-end demonstration, not production authentication or a payment flow; online checkout and server-side persistence are not connected.
